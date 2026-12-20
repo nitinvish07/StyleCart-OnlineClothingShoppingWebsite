@@ -1,0 +1,20 @@
+Test Case ID,Module,Scenario,Test Steps,Expected Result,Actual Result,Status
+REG01,Registration,Register with valid details,"Open Register; enter valid name/email/password/confirm password; click Create account",Registration successful,,Not Run
+REG02,Registration,Submit empty registration,"Open Register; leave all fields empty; click Create account",Required fields validation appears,,Not Run
+REG03,Registration,Invalid email,"Enter name; enter invalid email; enter matching password; submit",Invalid email message appears,,Not Run
+REG04,Registration,Existing email,"Register an email already registered; submit",Duplicate email message appears,,Not Run
+REG05,Registration,Password mismatch,"Enter different password and confirmation; submit",Password mismatch message appears,,Not Run
+LOG01,Login,Valid login,"Open Login; enter demo account credentials; click Login",Products page opens,,Not Run
+LOG02,Login,Invalid credentials,"Enter incorrect email/password; click Login",Invalid credentials message appears,,Not Run
+LOG03,Login,Empty login,"Leave email and password empty; click Login",Required fields message appears,,Not Run
+PRO01,Products,Display products,"Log in; open Products",Product cards are displayed,,Not Run
+PRO02,Products,Search product,"Search for shirt",Matching products are displayed,,Not Run
+PRO03,Products,Filter category,"Choose Women category",Only women's products are displayed,,Not Run
+PRO04,Products,Add to cart,"Log in; click Add to cart",Cart count increases,,Not Run
+PRO05,Cart,Remove item,"Open Cart; click Remove",Item is removed and total updates,,Not Run
+PRO06,Cart,Update quantity,"Change quantity to 2",Cart total updates correctly,,Not Run
+PAY01,Payment,Successful demo checkout,"Add product; checkout; enter valid shipping details; choose demo method; place order",Order confirmation appears,,Not Run
+PAY02,Payment,Empty checkout fields,"Submit checkout without required fields",Validation message appears,,Not Run
+PAY03,Payment,Invalid email,"Enter invalid email at checkout; submit",Invalid email message appears,,Not Run
+OUT01,Logout,Successful logout,"Log in; click Logout",Login page appears,,Not Run
+OUT02,Logout,Protected page access after logout,"Log out; try opening payment page directly",User is redirected to Login,,Not Run

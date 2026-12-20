@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="StyleCart Test Suite" verbose="1">
+  <test name="StyleCart UI Tests">
+    <classes>
+      <class name="com.stylecart.RegistrationTest"/>
+      <class name="com.stylecart.LoginTest"/>
+      <class name="com.stylecart.ProductsTest"/>
+      <class name="com.stylecart.PaymentTest"/>
+      <class name="com.stylecart.LogoutTest"/>
+    </classes>
+  </test>
+</suite>

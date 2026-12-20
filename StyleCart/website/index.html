@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleCart | Fashion for everyone</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Style<span>Cart</span></a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="login.html" data-guest>Login</a>
+      <a href="register.html" data-guest>Register</a>
+      <a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+      <button class="link-button" data-logout hidden>Logout</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW SEASON · NEW STYLE</p>
+        <h1>Find your<br><span>everyday look.</span></h1>
+        <p>Easy-going essentials and standout pieces for every wardrobe.</p>
+        <a class="button" href="products.html">Explore collection</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Fashion collection illustration">
+        <div class="art-circle"></div><div class="art-card">STYLE<br>YOUR<br>DAY.</div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">SHOP YOUR WAY</p><h2>Popular categories</h2></div><a href="products.html">View all products →</a></div>
+      <div class="category-grid">
+        <a class="category-card category-men" href="products.html?category=Men"><span>01</span><strong>Men</strong></a>
+        <a class="category-card category-women" href="products.html?category=Women"><span>02</span><strong>Women</strong></a>
+        <a class="category-card category-accessories" href="products.html?category=Accessories"><span>03</span><strong>Accessories</strong></a>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">HAND-PICKED FOR YOU</p><h2>Featured pieces</h2></div><a href="products.html">Shop collection →</a></div>
+      <div id="featured-products" class="product-grid"></div>
+    </section>
+  </main>
+  <footer>© 2026 StyleCart · Student learning project</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Create account | StyleCart</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body>
+<header class="site-header"><a class="logo" href="index.html">Style<span>Cart</span></a><nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="login.html">Login</a><a class="active" href="register.html">Register</a><a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a></nav></header>
+<main class="form-page"><section class="form-card"><p class="eyebrow">JOIN STYLECART</p><h1>Create account</h1><p class="muted">Create an account to start shopping.</p>
+<form id="register-form" novalidate>
+<label for="reg-name">Full name</label><input id="reg-name" name="name" type="text" autocomplete="name" required>
+<label for="reg-email">Email address</label><input id="reg-email" name="email" type="email" autocomplete="email" required>
+<label for="reg-password">Password</label><input id="reg-password" name="password" type="password" minlength="8" autocomplete="new-password" required>
+<label for="reg-confirm">Confirm password</label><input id="reg-confirm" name="confirmPassword" type="password" autocomplete="new-password" required>
+<p class="form-hint">Use at least 8 characters for this demo.</p>
+<button class="button full-width" type="submit">Create account</button><p id="register-message" class="message" role="status"></p>
+</form><p class="form-bottom">Already registered? <a href="login.html">Log in</a></p></section></main>
+<footer>© 2026 StyleCart · Student learning project</footer></body></html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Checkout | StyleCart</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body>
+<header class="site-header"><a class="logo" href="index.html">Style<span>Cart</span></a><nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a><button class="link-button" data-logout hidden>Logout</button></nav></header>
+<main class="form-page checkout-page"><section class="form-card wide-card"><p class="eyebrow">ALMOST YOURS</p><h1>Checkout</h1><div id="checkout-summary" class="order-summary"></div>
+<form id="payment-form" novalidate>
+<label for="customer-name">Full name</label><input id="customer-name" name="name" required>
+<label for="customer-email">Email address</label><input id="customer-email" name="email" type="email" required>
+<label for="shipping-address">Shipping address</label><textarea id="shipping-address" name="address" rows="3" required></textarea>
+<label for="payment-method">Payment method</label><select id="payment-method" name="method" required><option value="">Choose a demo method</option><option value="Cash on delivery">Cash on delivery</option><option value="Demo card">Demo card (simulation only)</option></select>
+<p class="form-hint">No real payment is processed. Do not enter real card details.</p>
+<button class="button full-width" type="submit">Place demo order</button><p id="payment-message" class="message" role="status"></p>
+</form></section></main><footer>© 2026 StyleCart · Student learning project</footer></body></html>
